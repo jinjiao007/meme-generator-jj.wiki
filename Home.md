@@ -2,7 +2,7 @@
 
 🚀 基于  [meme-generator](https://github.com/MemeCrafters/meme-generator) 做的扩展表情包仓库
 
-## [表情列表](../../wiki/表情列表)
+## [表情列表](../表情列表)
 
 ## 使用方式
 
